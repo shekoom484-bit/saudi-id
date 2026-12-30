@@ -1,0 +1,25 @@
+{
+  "name": "saudi-id",
+  "version": "0.1.0",
+  "description": "التحقق من الهوية الوطنية والإقامة السعودية: خانة التحقق، النوع، وتاريخ الميلاد الهجري — Saudi national ID and Iqama validator with no dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["saudi", "saudi-arabia", "iqama", "national-id", "validator", "luhn", "arabic", "هوية", "إقامة"],
+  "engines": { "node": ">=18" },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "publishConfig": { "access": "public" },
+  "repository": { "type": "git", "url": "git+https://github.com/shekoom484-bit/saudi-id.git" },
+  "homepage": "https://shekoom484-bit.github.io/saudi-id/",
+  "bugs": { "url": "https://github.com/shekoom484-bit/saudi-id/issues" },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "demo": "node scripts/build-demo.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": { "esbuild": "^0.24.2", "typescript": "^5.7.2", "vitest": "^3.0.0", "@types/node": "^22.10.2" }
+}

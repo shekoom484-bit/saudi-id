@@ -1,0 +1,49 @@
+:root {
+  --bg: #080d1a;
+  --panel: #0e1626;
+  --panel-2: #142034;
+  --line: #1f2f47;
+  --text: #e8eefb;
+  --muted: #8ea3c4;
+  --accent: #60a5fa;
+  --ok: #34d399;
+  --bad: #f87171;
+  font-family: "Segoe UI", "Cairo", "Noto Kufi Arabic", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 32px 20px;
+  background: radial-gradient(900px 420px at 85% -10%, #10233f 0%, var(--bg) 62%);
+  color: var(--text); min-height: 100vh;
+}
+.top { max-width: 820px; margin: 0 auto 20px; }
+h1 { margin: 0; font-size: 28px; letter-spacing: -0.5px; }
+.top p { margin: 8px 0 0; line-height: 1.7; font-size: 14.5px; }
+h2 { margin: 0 0 14px; font-size: 14.5px; color: var(--muted); font-weight: 600; }
+.muted { color: var(--muted); }
+.small { font-size: 12.5px; line-height: 1.8; margin: 12px 0 0; }
+main { max-width: 820px; margin: 0 auto; display: grid; gap: 14px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 20px; }
+label { display: grid; gap: 8px; font-size: 12.5px; color: var(--muted); }
+input {
+  font: inherit; font-size: 24px; letter-spacing: 2px; color: var(--text); background: var(--panel-2);
+  border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; width: 100%; text-align: center;
+}
+input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.status { margin: 16px 0 6px; font-size: 18px; font-weight: 600; }
+.status.ok { color: var(--ok); }
+.status.bad { color: var(--bad); }
+.facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 14px; }
+.fact { background: var(--panel-2); border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; font-size: 13px; }
+.fact b { color: var(--accent); font-weight: 600; }
+button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid var(--line); background: transparent; color: var(--text); padding: 9px 14px; }
+button:hover { background: var(--panel-2); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+td { padding: 9px 10px; border-bottom: 1px solid #17233a; }
+td:first-child { color: var(--muted); width: 130px; }
+.foot { max-width: 820px; margin: 20px auto 0; color: var(--muted); font-size: 12.5px; }
+.foot a { color: var(--accent); }
+@media (max-width: 700px) {
+  body { padding: 20px 14px; }
+  input { font-size: 20px; }
+}

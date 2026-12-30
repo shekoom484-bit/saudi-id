@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>التحقق من الهوية والإقامة السعودية</title>
+    <meta name="description" content="أداة مجانية للتحقق من رقم الهوية الوطنية والإقامة السعودية: خانة التحقق، النوع، وتاريخ الميلاد الهجري. الحساب في المتصفح." />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231e3a8a'/%3E%3Cpath d='M16 7l7 3v6c0 5-3 8-7 9-4-1-7-4-7-9v-6z' fill='white'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <header class="top">
+      <h1>التحقق من الهوية والإقامة</h1>
+      <p class="muted">رقم الهوية الوطنية (يبدأ بـ1) أو الإقامة (يبدأ بـ2)، ١٠ أرقام، وآخر رقم محسوب بـLuhn.</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <label>الرقم
+          <input id="id" inputmode="numeric" placeholder="1XXXXXXXXX" dir="ltr" value="1051208344" />
+        </label>
+        <p id="status" class="status"></p>
+        <div class="facts" id="facts"></div>
+        <button id="sample" class="ghost" type="button">جرّب رقماً صالحاً عشوائياً</button>
+      </section>
+
+      <section class="card">
+        <h2>إيه اللي بيتحقق منه</h2>
+        <table>
+          <tbody>
+            <tr><td>الطول</td><td>١٠ أرقام بالضبط</td></tr>
+            <tr><td>البداية</td><td>1 = مواطن، 2 = مقيم</td></tr>
+            <tr><td>الرقم الأخير</td><td>Luhn mod 10 على التسعة الأولى</td></tr>
+            <tr><td>تاريخ الميلاد</td><td>الأرقام ٢–٧ بصيغة YYMMDD هجري</td></tr>
+          </tbody>
+        </table>
+        <p class="muted small">
+          تاريخ الميلاد مستخرج باجتهاد: الرقم لا يحمل القرن، فالمكتبة تفترض 14xx للسنين 00–49 و13xx للسنين 50–99،
+          وتتحقق من صحة الشهر واليوم. التحقق من خانة التحقق هو الحكم على صحة الرقم.
+        </p>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p>
+        <a href="https://github.com/shekoom484-bit/saudi-id">الكود على GitHub</a> · مكتبة TypeScript بنفس المنطق،
+        بدون اعتماديات، ومع اختبارات.
+      </p>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
