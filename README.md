@@ -1,3 +1,5 @@
+[![CI](https://github.com/shekoom484-bit/saudi-id/actions/workflows/ci.yml/badge.svg)](https://github.com/shekoom484-bit/saudi-id/actions/workflows/ci.yml)
+
 # saudi-id — التحقق من الهوية الوطنية والإقامة السعودية
 
 **English summary:** Validate Saudi national ID (هوية وطنية) and Iqama (إقامة) numbers: length, prefix, and the Luhn mod 10 check digit, plus the type and the Hijri birth date the number carries. Zero dependencies, works in Node and the browser, Arabic-Indic digits accepted. 7 tests, and a cross-check against an independent implementation over 500 random numbers with 0 disagreements.
